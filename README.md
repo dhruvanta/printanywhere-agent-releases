@@ -9,7 +9,7 @@ installers only. The source code is private.
 - Latest installer: **[PrintAnywhereAgent.msi](https://github.com/dhruvanta/printanywhere-agent-releases/releases/latest/download/PrintAnywhereAgent.msi)**
 - More information: https://www.dhruvantasystems.com/download/printanywhere-agent
 
-Please use the latest version. Older versions are not offered.
+Please use the latest version.
 
 ## Check your download
 1. Right-click the file, then Properties, then Digital Signatures. The signer must be
