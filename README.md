@@ -1,17 +1,20 @@
-# PrintAnywhere Agent — Releases
+# Parcho Agent releases
 
 > Maintained by Dhruvanta Systems Private Limited.
 
-Official **signed** Windows installers for the PrintAnywhere Agent by **Dhruvanta Systems Private Limited**. This repository hosts release binaries only; the source code is maintained privately.
+Signed Windows installers of the Parcho Agent, the program for print shop PCs on Parcho. This page hosts
+installers only. The source code is private.
 
 ## Download
-- Latest installer (stable URL): **[PrintAnywhereSetup.exe](https://github.com/Jayashanker-Padishala/printanywhere-agent-releases/releases/latest/download/PrintAnywhereSetup.exe)**
-- All versions: see [Releases](https://github.com/Jayashanker-Padishala/printanywhere-agent-releases/releases)
-- More info: https://www.dhruvantasystems.com/download
+- Latest installer: **[PrintAnywhereAgent.msi](https://github.com/dhruvanta/printanywhere-agent-releases/releases/latest/download/PrintAnywhereAgent.msi)**
+- More information: https://www.dhruvantasystems.com/download/printanywhere-agent
 
-## Verify your download
-1. **Publisher signature (automatic):** right-click the file → Properties → Digital Signatures → signer should be `Dhruvanta Systems Private Limited` (Authenticode, RFC3161-timestamped). Windows SmartScreen also shows this publisher at install time.
-2. **Checksum (optional):** download `SHA256SUMS.txt` from the same release, then in PowerShell:
-   `Get-FileHash .\PrintAnywhereSetup.exe -Algorithm SHA256` — the hash must match the line in `SHA256SUMS.txt`.
+Please use the latest version.
 
-Every release is built by CI that hard-fails unless the binaries are signed, and is scanned with VirusTotal before publishing.
+## Check your download
+1. Right-click the file, then Properties, then Digital Signatures. The signer must be
+   `Dhruvanta Systems Private Limited`.
+2. Or compare the checksum: download `SHA256SUMS.txt` from the same release and run
+   `Get-FileHash .\PrintAnywhereAgent.msi -Algorithm SHA256` in PowerShell. The two must match.
+
+Help: support@dhruvantasystems.com
